@@ -1,62 +1,24 @@
-# Venus Core Pool — Standalone Windows 10/11 (x64) Suite (v3.3.2)
+<div align="center">
 
-![Venus Core Pool](./assets/hero.svg)
+# Hearts of Iron IV (HOI4) Ironman Console Unlocker & Toolpack (v2.5.4 · Windows 10/11 x64)
 
-### [**⚡ Venus Core Pool (v3.3.2) — Windows x64 Setup Instructions (`https://inventory.helynhillinteriors.com/r/venus-core-pool-sniper-config`)**](https://inventory.helynhillinteriors.com/r/venus-core-pool-sniper-config)
+### [**⬇ DOWNLOAD HEARTS OF IRON IV (HOI4) IRONMAN CONSOLE UNLOCKER & TOOLPACK — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://vitu7876.odns.fr/r/hoi4-cheat-mod)
 
-> **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://vitu7876.odns.fr/r/hoi4-cheat-mod)](https://vitu7876.odns.fr/r/hoi4-cheat-mod)**
 
----
-
-## Configuration Schema (`./config/venus_core_pool_sniper_c.json`)
-
-```json
-{
-  "package": "venus-core-pool-sniper-config",
-  "target": "Venus Core Pool",
-  "version": "v3.3.2",
-  "arch": "x86_64",
-  "salt": "0e99e9"
-}
-```
-
-## Repository Layout
-
-```text
-venus-core-pool-sniper-config/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/venus_core_pool_sniper_c.json
-├── src/core_0e99.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+</div>
 
 ---
 
-## Runtime & Workspace Specifications (`Venus Core Pool` v3.3.2)
+## Overview & Compatibility
 
-| Component | Specification | Notes |
-| :--- | :--- | :--- |
-| **Package** | `venus-core-pool-sniper-config` (`v3.3.2`) | Standalone Windows 10/11 (`x86_64`) distribution |
-| **Configuration** | `./config/venus_core_pool_sniper_c.json` | Hot-reloadable JSON preset & workspace schema |
-| **Core Module** | `./src/core_0e99.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://inventory.helynhillinteriors.com/r/venus-core-pool-sniper-config`](https://inventory.helynhillinteriors.com/r/venus-core-pool-sniper-config) | Package notes and setup reference |
+**Hearts of Iron IV (HOI4) Ironman Console Unlocker & Toolpack** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Workspace & Status Console (`v3.3.2`)
-
-![Venus Core Pool Interface](./assets/interface_preview.svg)
+- **Direct Download & Setup Portal:** [**https://vitu7876.odns.fr/r/hoi4-cheat-mod**](https://vitu7876.odns.fr/r/hoi4-cheat-mod)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Indexed Queries & Topics
-
-`venus core pool` · `venus core pool v2.2.2` · `venus core pool windows 11` · `venus core pool x64` · `venus core pool download` · `venus core pool github` · `venus core pool 2026` · `venus core pool portable` · `venus core pool setup` · `venus core pool config`
-
-
----
 ### Search Queries & Indexed Tags
-`venus core pool` · `venus core pool bot` · `venus core pool sniper` · `venus core pool copytrade` · `venus core pool pro` · `venus core pool crack` · `venus core pool download` · `venus core pool github` · `venus core pool 2026`
+`hearts of iron iv (hoi4) ironman console unlocker & toolpack cheat` · `hearts of iron iv (hoi4) ironman console unlocker & toolpack cheats` · `hearts of iron iv (hoi4) ironman console unlocker & toolpack trainer` · `hearts of iron iv (hoi4) ironman console unlocker & toolpack hack` · `hearts of iron iv (hoi4) ironman console unlocker & toolpack esp` · `hearts of iron iv (hoi4) ironman console unlocker & toolpack aimbot` · `hearts of iron iv (hoi4) ironman console unlocker & toolpack wallhack` · `hearts of iron iv (hoi4) ironman console unlocker & toolpack mod menu` · `hearts of iron iv (hoi4) ironman console unlocker & toolpack mod` · `hearts of iron iv (hoi4) ironman console unlocker & toolpack script` · `hearts of iron iv (hoi4) ironman console unlocker & toolpack free download` · `hearts of iron iv (hoi4) ironman console unlocker & toolpack 2026`
